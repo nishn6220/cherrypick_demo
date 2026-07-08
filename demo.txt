@@ -1,2 +1,4 @@
-echo "Hi this is teh first commit in cherry pick"
+echo "Hi this is the first commit in cherry pick"
+echo "This is the 2nd commit in cherry pick"
+
 
